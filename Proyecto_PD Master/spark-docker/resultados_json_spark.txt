@@ -1,0 +1,38 @@
+RESULTADOS APP JSON SPARK DISTRIBUIDO
+PC1 lanza la aplicación Spark.
+PC2 y PC3 procesan particiones como Workers.
+
+Total de registros procesados: 129228
+Total mayores de 30 años: 90461
+Total con ingreso mayor a 30000: 66205
+Total activos: 64546
+Total estudiantes: 25831
+Total personas de Aguascalientes: 26121
+
+DISTRIBUCION POR WORKER:
+{'particion': 0, 'worker': 'e5b7103aed45', 'registros_procesados': 10240, 'mayores_30': 7169, 'ingresos_mayores_30000': 5224, 'activos': 5111, 'estudiantes': 2105, 'aguascalientes': 2056, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_0.json'}
+{'particion': 1, 'worker': 'e5b7103aed45', 'registros_procesados': 11264, 'mayores_30': 7972, 'ingresos_mayores_30000': 5749, 'activos': 5672, 'estudiantes': 2244, 'aguascalientes': 2276, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_1.json'}
+{'particion': 2, 'worker': 'e5b7103aed45', 'registros_procesados': 10240, 'mayores_30': 7101, 'ingresos_mayores_30000': 5175, 'activos': 5134, 'estudiantes': 2014, 'aguascalientes': 2033, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_2.json'}
+{'particion': 3, 'worker': 'e5b7103aed45', 'registros_procesados': 11264, 'mayores_30': 7876, 'ingresos_mayores_30000': 5766, 'activos': 5596, 'estudiantes': 2273, 'aguascalientes': 2245, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_3.json'}
+{'particion': 4, 'worker': 'e5b7103aed45', 'registros_procesados': 10240, 'mayores_30': 7141, 'ingresos_mayores_30000': 5236, 'activos': 5139, 'estudiantes': 2119, 'aguascalientes': 2120, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_4.json'}
+{'particion': 5, 'worker': 'e5b7103aed45', 'registros_procesados': 11264, 'mayores_30': 7814, 'ingresos_mayores_30000': 5694, 'activos': 5628, 'estudiantes': 2216, 'aguascalientes': 2341, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_5.json'}
+{'particion': 6, 'worker': 'e5b7103aed45', 'registros_procesados': 11264, 'mayores_30': 7987, 'ingresos_mayores_30000': 5839, 'activos': 5587, 'estudiantes': 2222, 'aguascalientes': 2213, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_6.json'}
+{'particion': 7, 'worker': 'e5b7103aed45', 'registros_procesados': 10240, 'mayores_30': 7173, 'ingresos_mayores_30000': 5264, 'activos': 5048, 'estudiantes': 2023, 'aguascalientes': 2096, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_7.json'}
+{'particion': 8, 'worker': 'e5b7103aed45', 'registros_procesados': 11264, 'mayores_30': 7852, 'ingresos_mayores_30000': 5799, 'activos': 5615, 'estudiantes': 2238, 'aguascalientes': 2259, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_8.json'}
+{'particion': 9, 'worker': 'e5b7103aed45', 'registros_procesados': 10240, 'mayores_30': 7155, 'ingresos_mayores_30000': 5275, 'activos': 5151, 'estudiantes': 1951, 'aguascalientes': 2080, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_9.json'}
+{'particion': 10, 'worker': 'e5b7103aed45', 'registros_procesados': 11264, 'mayores_30': 7888, 'ingresos_mayores_30000': 5811, 'activos': 5665, 'estudiantes': 2229, 'aguascalientes': 2253, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_10.json'}
+{'particion': 11, 'worker': 'e5b7103aed45', 'registros_procesados': 10444, 'mayores_30': 7333, 'ingresos_mayores_30000': 5373, 'activos': 5200, 'estudiantes': 2197, 'aguascalientes': 2149, 'archivo_evidencia_worker': '/tmp/resultados_spark/worker_e5b7103aed45_particion_11.json'}
+
+CONTEO POR ESTADO:
+Guanajuato: 26025
+CDMX: 25655
+Aguascalientes: 26121
+Jalisco: 25761
+Zacatecas: 25666
+
+PROMEDIO INGRESO POR OCUPACION:
+Empleado: 30612.21
+Estudiante: 30827.88
+Docente: 30668.35
+Comerciante: 30645.99
+Programador: 30827.74
